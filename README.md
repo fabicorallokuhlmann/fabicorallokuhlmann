@@ -1,181 +1,226 @@
-<!--
-**fabicorallokuhlmann/fabicorallokuhlmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+## Hi, I'm Fabi! 👋
 
-## 🌎 English Version (scroll down for 🇧🇷 Portuguese)
+### People Analytics & BI Specialist | Data Analytics | Neuroscience
 
-### Hi there, I'm Fabi :)
-
-#### I turn complex data into meaningful insights that support real-world decisions.
-#### With a degree in Neuroscience, I currently work in People Analytics, creating predictive and clustering models, and storytelling dashboards that drive growth for people and businesses.
----
-
-### 👩‍💻 About Me:
-- 🧠 **Neuroscience Graduate**
-- 📊 **People Analytics Specialist** in action  
-- 🤖 **Data Scientist** in progress  
-- 🎮 **Nintendo rules** 🤘  
-- 🧘 **Meditation lover**  
-- ✨ Practicing **archery**, **roller-skating**, **footvolley**, **soccer** and **kitesurfing** 
----
-
-### 🚀 Tools & Technologies:
-
-#### 🧠 Data & Analytics
-<div display="inline">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" width="90"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" width="90"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" width="75"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" width="85"/>
-<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" width="160"/>
-
-#### ⚙️ Automation & Scripting
-<img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" width="150"/>
-<img src="https://img.shields.io/badge/Make-000000?style=for-the-badge&logo=make&logoColor=white" width="70"/>
-<img src="https://img.shields.io/badge/n8n-EA4C89?style=for-the-badge&logo=n8n&logoColor=white" width="65"/>
-<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white" width="100"/> 
-
-#### ☁️ Development & Version Control
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" width="60"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" width="70"/>
-<div>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://linkedin.com/in/fabianacorallokuhlmann">
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      </a>
+    </td>
+    <td>
+      <a href="https://sites.google.com/view/portfoliodeprojetosfabianack/in%C3%ADcio">
+        <img src="https://img.shields.io/badge/Portfolio-Explore-255E63?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+      </a>
+    </td>
+    <td>
+      <a href="mailto:fabiana.corallo01@gmail.com">
+        <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📚 In My Workflow:
+## 🧠 About Me
 
-<div align="inline">
-  <img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white" width="80" />
-  <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" width="80" />
-  <img src="https://img.shields.io/badge/Matplotlib-8B0000?style=for-the-badge&logo=jupyter&logoColor=white" width="100" />
-  <img src="https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white" width="80" />
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" width="105" />
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" width="65" />
-  <img src="https://img.shields.io/badge/NLTK-391806?style=for-the-badge&logo=python&logoColor=white" width="65" />
-  <img src="https://img.shields.io/badge/openpyxl-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" width="85" />
-  <img src="https://img.shields.io/badge/Requests-005571?style=for-the-badge&logo=python&logoColor=white" width="85" />
-  <img src="https://img.shields.io/badge/gspread-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" width="85" />
-</div>
+I turn complex data into meaningful insights that help organizations make better decisions.
 
----
+With an academic background in **Neuroscience** and professional experience in **People Analytics, Business Intelligence and Data Analytics**, I work at the intersection of people, technology and business.
 
-### 🌍 Languages:
+My experience combines analytical thinking, technical problem-solving and business understanding. I build data-driven solutions, develop predictive models, automate processes and create analytical dashboards that transform information into actionable insights.
 
-- 🇧🇷 Portuguese (native)  
-- 🌐 English (advanced)  
+I'm particularly interested in:
+
+- 📊 People Analytics & Workforce Intelligence
+- 🤖 Predictive Modeling & Machine Learning
+- 📈 Business Intelligence & Data Storytelling
+- 🏗️ Data Engineering & Analytics Engineering
+- ⚙️ Data Automation & API Integration
+- 🧠 Behavioral Data & Neuroscience
+
+**My philosophy:** Data is more than numbers. It's an opportunity to understand people, uncover patterns and create meaningful impact.
 
 ---
 
-### 🔗 Other Links:
+## 🏗️ Data Engineering in Practice
 
-<a href="https://linkedin.com/in/fabianacorallokuhlmann">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>    
-  
-<a href="https://sites.google.com/view/portfoliodeprojetosfabianack/in%C3%ADcio">
-<img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" width ="100"/>
-</a>
+### HR Data Warehouse | Architecture & Integration
 
-<a href="mailto:fabiana.corallo01@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width ="80"/> 
-</a> 
+Built an **HR Data Warehouse from scratch**, integrating multiple HRIS platforms through Python and APIs, and establishing a centralized PostgreSQL data layer hosted on AWS.
 
----
+This architecture enables scalable BI dashboards, automated business reporting and centralized HR data management.
 
-## 🇧🇷 Versão em Português (see above for 🌎 English)
+**Key capabilities:**
 
-### Oie, Fabi aqui :)
+- Multi-source HRIS data integration
+- Python-based API data extraction
+- Centralized PostgreSQL data architecture
+- Cloud-hosted infrastructure on AWS
+- Automated data processing and reporting
+- Scalable data foundation for People Analytics
 
-#### 🎯 Ajudo a transformar dados complexos em insights que apoiam decisões reais e com significado.
+**Core technologies:**
 
-#### Sou graduada em Neurociência e atualmente atuo com People Analytics, desenvolvendo modelos preditivos, análises de clusters e dashboards com storytelling de dados que impulsionam o crescimento de pessoas e negócios.
----
-
-### 👩‍💻 Sobre mim:
-- 🧠 **Graduada em Neurociência**  
-- 📊 **Analista de People Analytics** em atuação  
-- 🤖 **Cientista de dados** em progresso  
-- 🎮 **Nintendo rules** 🤘  
-- 🧘 **Apaixonada por meditação**
-- ✨ Praticante de **tiro com arco**, **patinação**, **futevôlei**, **futebol** e **kitesurf**  
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+</p>
 
 ---
 
-### 🚀 Ferramentas e Tecnologias:
+## 🛠️ Tech Stack
 
-#### 🧠 Dados e Analytics
-<div display="inline">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" width="90"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" width="90"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" width="75"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" width="85"/>
-<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" width="160"/>
-</div>
+### 📊 Data Analytics & Business Intelligence
 
-#### ⚙️ Automação e Scripting
-<div display="inline">
-<img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" width="150"/>
-<img src="https://img.shields.io/badge/Make-000000?style=for-the-badge&logo=make&logoColor=white" width="70"/>
-<img src="https://img.shields.io/badge/n8n-EA4C89?style=for-the-badge&logo=n8n&logoColor=white" width="65"/>
-<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" width="130"/>
-<img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white" width="100"/> 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="DAX" />
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square&logo=powerbi&logoColor=white" alt="Power Query" />
+  <img src="https://img.shields.io/badge/Looker-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+</p>
 
-#### ☁️ Desenvolvimento e Controle de Versão
-<div display="inline">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" width="60"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" width="70"/>
-</div>
+### 🤖 Data Science & Machine Learning
 
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
+  <img src="https://img.shields.io/badge/NLTK-391806?style=flat-square&logo=python&logoColor=white" alt="NLTK" />
+</p>
 
----
+### ☁️ Data Engineering & Cloud Infrastructure
 
-### 📚 Bibliotecas que utilizo:
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON" />
+</p>
 
-<div align="inline">
-  <img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white" width="80" />
-  <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" width="80" />
-  <img src="https://img.shields.io/badge/Matplotlib-8B0000?style=for-the-badge&logo=jupyter&logoColor=white" width="100" />
-  <img src="https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white" width="80" />
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" width="105" />
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" width="65" />
-  <img src="https://img.shields.io/badge/NLTK-391806?style=for-the-badge&logo=python&logoColor=white" width="65" />
-  <img src="https://img.shields.io/badge/openpyxl-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" width="85" />
-  <img src="https://img.shields.io/badge/Requests-005571?style=for-the-badge&logo=python&logoColor=white" width="85" />
-  <img src="https://img.shields.io/badge/gspread-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" width="85" />
-</div>
+### ⚙️ Automation & API Integration
 
----
+<p>
+  <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/gspread-34A853?style=flat-square&logo=google&logoColor=white" alt="gspread" />
+  <img src="https://img.shields.io/badge/Requests-005571?style=flat-square&logo=python&logoColor=white" alt="Requests" />
+  <img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="openpyxl" />
+</p>
 
-### 🌍 Idiomas:
+### ✨ AI Tools & AI-Assisted Development
 
-- 🇧🇷 Português (nativo)  
-- 🌐 Inglês (avançado)  
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+</p>
 
----
+I leverage AI assistants to support analytical workflows, Python development, SQL problem-solving, debugging, documentation and productivity.
 
-### 🔗 Outras redes:
+### 💻 Development Environment & Version Control
 
-<a href="https://linkedin.com/in/fabianacorallokuhlmann">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>    
-  
-<a href="https://sites.google.com/view/portfoliodeprojetosfabianack/in%C3%ADcio">
-<img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" width ="100"/>
-</a>
-
-<a href="mailto:fabiana.corallo01@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width ="80"/> 
-</a> 
+<p>
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" alt="DBeaver" />
+  <img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 ---
 
-<!-- Se quiser reativar a seção de projetos futuramente, posso te ajudar a estruturar isso -->
-<!-- If you want to showcase featured projects later, I can help you with that -->
+## 📌 Featured Projects
+
+I enjoy developing solutions that combine data analysis, automation, machine learning and business intelligence.
+
+Explore my pinned repositories to discover projects involving:
+
+- People Analytics & Workforce Intelligence
+- Predictive Analytics & Customer Segmentation
+- Business Intelligence & Data Visualization
+- Data Integration & Automation
+- Python & SQL Analytics
+
+---
+
+## 📊 GitHub Overview
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fabicorallokuhlmann&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabicorallokuhlmann&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+</p>
+
+---
+
+## 🌍 Languages
+
+- 🇧🇷 Portuguese — Native
+- 🇬🇧 English — Advanced
+
+---
+
+## 🎯 Beyond Data
+
+When I'm not exploring datasets, I enjoy discovering new challenges and experiences.
+
+🎮 Nintendo enthusiast | 🧘 Meditation | 🏹 Archery | 🛼 Roller skating | ⚽ Sports | 🌊 Kitesurfing
+
+---
+
+<details>
+  <summary>🇧🇷 Leia a versão em português</summary>
+
+## Sobre mim
+
+Transformo dados complexos em insights relevantes que apoiam decisões melhores.
+
+Sou graduada em **Neurociência** e atuo com **People Analytics, Business Intelligence e Data Analytics**, conectando pessoas, tecnologia e negócios.
+
+Minha experiência combina análise de dados, desenvolvimento de modelos preditivos, automação de processos, integração de sistemas e construção de soluções de BI.
+
+### 🏗️ Engenharia de Dados na prática
+
+Construí um Data Warehouse de RH do zero, integrando múltiplas plataformas HRIS por meio de Python e APIs e estabelecendo uma camada centralizada de dados em PostgreSQL, hospedada na AWS.
+
+Essa arquitetura possibilita dashboards escaláveis, relatórios automatizados e uma gestão mais centralizada dos dados de RH.
+
+### Áreas de interesse
+
+- People Analytics e Workforce Intelligence
+- Modelagem Preditiva e Machine Learning
+- Business Intelligence e Data Storytelling
+- Engenharia e Integração de Dados
+- Automação e Inteligência Artificial aplicada
+- Comportamento Humano e Neurociência
+
+### Idiomas
+
+- 🇧🇷 Português — Nativo
+- 🇬🇧 Inglês — Avançado
+
+### Além dos dados
+
+🎮 Nintendo | 🧘 Meditação | 🏹 Tiro com arco | 🛼 Patinação | ⚽ Esportes | 🌊 Kitesurf
+
+</details>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=fabicorallokuhlmann&style=flat-square&color=2F81F7" alt="Profile views" />
+</p>
+
+<p align="center">
+  <i>Curiosity drives discovery. Data turns it into impact. ✨</i>
+</p>
