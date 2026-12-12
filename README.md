@@ -2,6 +2,10 @@
 
 ### People Analytics & BI Specialist | Data Analytics | Neuroscience
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Turning+data+into+meaningful+insights;Connecting+people%2C+technology+%26+business;Building+data-driven+solutions+that+matter" alt="Typing SVG" />
+</p>
+
 <table align="center">
   <tr>
     <td>
