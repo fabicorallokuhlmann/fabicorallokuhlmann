@@ -3,49 +3,24 @@
 ### People Analytics & BI Specialist | Data Analytics | Neuroscience
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Turning+data+into+meaningful+insights;Connecting+people%2C+technology+%26+business;Building+data-driven+solutions+that+matter" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Turning+data+into+meaningful+insights;Connecting+people%2C+technology+%26+business;Building+data-driven+solutions+that+matter" alt="Turning data into meaningful insights" />
 </p>
 
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://linkedin.com/in/fabianacorallokuhlmann">
-        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-      </a>
-    </td>
-    <td>
-      <a href="https://sites.google.com/view/portfoliodeprojetosfabianack/in%C3%ADcio">
-        <img src="https://img.shields.io/badge/Portfolio-Explore-255E63?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-      </a>
-    </td>
-    <td>
-      <a href="mailto:fabiana.corallo01@gmail.com">
-        <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://linkedin.com/in/fabianacorallokuhlmann"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://sites.google.com/view/portfoliodeprojetosfabianack/in%C3%ADcio"><img src="https://img.shields.io/badge/Portfolio-Explore-255E63?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:fabiana.corallo01@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
 ## 🧠 About Me
 
-I turn complex data into meaningful insights that help organizations make better decisions.
+I turn complex data into insights that help organizations make better decisions. With a background in **Neuroscience** and hands-on experience in **People Analytics, Business Intelligence and Data Analytics**, I work where people, technology and business meet.
 
-With an academic background in **Neuroscience** and professional experience in **People Analytics, Business Intelligence and Data Analytics**, I work at the intersection of people, technology and business.
+I build end-to-end data solutions: integrating sources, modeling data, developing predictive models, automating processes and designing dashboards that turn information into action.
 
-My experience combines analytical thinking, technical problem-solving and business understanding. I build data-driven solutions, develop predictive models, automate processes and create analytical dashboards that transform information into actionable insights.
-
-I'm particularly interested in:
-
-- 📊 People Analytics & Workforce Intelligence
-- 🤖 Predictive Modeling & Machine Learning
-- 📈 Business Intelligence & Data Storytelling
-- 🏗️ Data Engineering & Analytics Engineering
-- ⚙️ Data Automation & API Integration
-- 🧠 Behavioral Data & Neuroscience
-
-**My philosophy:** Data is more than numbers. It's an opportunity to understand people, uncover patterns and create meaningful impact.
+> **Data is more than numbers.** It's an opportunity to understand people, uncover patterns and create meaningful impact.
 
 ---
 
@@ -53,34 +28,40 @@ I'm particularly interested in:
 
 ### HR Data Warehouse | Architecture & Integration
 
-Built an **HR Data Warehouse from scratch**, integrating multiple HRIS platforms through Python and APIs, and establishing a centralized PostgreSQL data layer hosted on AWS.
+Built an **HR Data Warehouse from scratch**, integrating **[N] HRIS platforms** through **Python** and **REST APIs** into a centralized **PostgreSQL** layer hosted on **AWS**, which now feeds the company's **Power BI** dashboards.
 
-This architecture enables scalable BI dashboards, automated business reporting and centralized HR data management.
+```mermaid
+graph LR
+  A["HRIS 1"] -- "Python and APIs" --> D[("PostgreSQL on AWS")]
+  B["HRIS 2"] -- "Python and APIs" --> D
+  C["HRIS N"] -- "Python and APIs" --> D
+  D --> E["Power BI Dashboards"]
+  D --> F["Automated Reports"]
+```
 
-**Key capabilities:**
+**Impact:**
 
-- Multi-source HRIS data integration
-- Python-based API data extraction
-- Centralized PostgreSQL data architecture
-- Cloud-hosted infrastructure on AWS
-- Automated data processing and reporting
-- Scalable data foundation for People Analytics
+- 🔗 **[N] data sources** unified into a single source of truth
+- ⏱️ **~[X] hours/month** of manual reporting eliminated
+- 📊 **[N] dashboards** serving **[N] stakeholders** across [areas]
+- 🚀 Scalable foundation for People Analytics and predictive models
 
-**Core technologies:**
+---
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-</p>
+## 📌 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Project name 1](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result, e.g. "Predicts employee attrition risk (AUC 0.87)"] | Python · scikit-learn |
+| **[Project name 2](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result] | Python · Plotly |
+| **[Project name 3](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result] | SQL · Power BI |
+| **[Project name 4](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result] | Python · APIs · gspread |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 📊 Data Analytics & Business Intelligence
+**📊 Analytics & BI**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -93,19 +74,19 @@ This architecture enables scalable BI dashboards, automated business reporting a
   <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
 </p>
 
-### 🤖 Data Science & Machine Learning
+**🤖 Data Science & Machine Learning**
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
   <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
-  <img src="https://img.shields.io/badge/NLTK-391806?style=flat-square&logo=python&logoColor=white" alt="NLTK" />
+  <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" alt="NLTK" />
 </p>
 
-### ☁️ Data Engineering & Cloud Infrastructure
+**☁️ Data Engineering & Automation**
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -113,117 +94,67 @@ This architecture enables scalable BI dashboards, automated business reporting a
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" alt="REST APIs" />
   <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON" />
-</p>
-
-### ⚙️ Automation & API Integration
-
-<p>
   <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
   <img src="https://img.shields.io/badge/gspread-34A853?style=flat-square&logo=google&logoColor=white" alt="gspread" />
-  <img src="https://img.shields.io/badge/Requests-005571?style=flat-square&logo=python&logoColor=white" alt="Requests" />
-  <img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="openpyxl" />
+  <img src="https://img.shields.io/badge/Requests-005571?style=flat-square" alt="Requests" />
+  <img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square" alt="openpyxl" />
 </p>
 
-### ✨ AI Tools & AI-Assisted Development
-
-<p>
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-</p>
-
-I leverage AI assistants to support analytical workflows, Python development, SQL problem-solving, debugging, documentation and productivity.
-
-### 💻 Development Environment & Version Control
+**💻 Tools**
 
 <p>
   <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" alt="DBeaver" />
-  <img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
----
-
-## 📌 Featured Projects
-
-I enjoy developing solutions that combine data analysis, automation, machine learning and business intelligence.
-
-Explore my pinned repositories to discover projects involving:
-
-- People Analytics & Workforce Intelligence
-- Predictive Analytics & Customer Segmentation
-- Business Intelligence & Data Visualization
-- Data Integration & Automation
-- Python & SQL Analytics
+✨ I use AI assistants (ChatGPT, Claude, Gemini) to accelerate Python and SQL development, debugging and documentation.
 
 ---
 
-## 📊 GitHub Overview
+## 🌍 Beyond Data
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fabicorallokuhlmann&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabicorallokuhlmann&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
+🇧🇷 Portuguese (native) · 🇬🇧 English (advanced)
 
----
-
-## 🌍 Languages
-
-- 🇧🇷 Portuguese — Native
-- 🇬🇧 English — Advanced
-
----
-
-## 🎯 Beyond Data
-
-When I'm not exploring datasets, I enjoy discovering new challenges and experiences.
-
-🎮 Nintendo enthusiast | 🧘 Meditation | 🏹 Archery | 🛼 Roller skating | ⚽ Sports | 🌊 Kitesurfing
+🎮 Nintendo · 🧘 Meditation · 🏹 Archery · 🛼 Roller skating · ⚽ Sports · 🌊 Kitesurfing
 
 ---
 
 <details>
   <summary>🇧🇷 Leia a versão em português</summary>
 
-## Sobre mim
+<br/>
 
-Transformo dados complexos em insights relevantes que apoiam decisões melhores.
+### 🧠 Sobre mim
 
-Sou graduada em **Neurociência** e atuo com **People Analytics, Business Intelligence e Data Analytics**, conectando pessoas, tecnologia e negócios.
+Transformo dados complexos em insights que ajudam organizações a tomar decisões melhores. Com formação em **Neurociência** e experiência prática em **People Analytics, Business Intelligence e Data Analytics**, atuo onde pessoas, tecnologia e negócios se encontram.
 
-Minha experiência combina análise de dados, desenvolvimento de modelos preditivos, automação de processos, integração de sistemas e construção de soluções de BI.
+Construo soluções de dados de ponta a ponta: integração de fontes, modelagem de dados, modelos preditivos, automação de processos e dashboards que transformam informação em ação.
 
-### 🏗️ Engenharia de Dados na prática
+> **Dados são mais do que números.** São uma oportunidade de entender pessoas, revelar padrões e gerar impacto real.
 
-Construí um Data Warehouse de RH do zero, integrando múltiplas plataformas HRIS por meio de Python e APIs e estabelecendo uma camada centralizada de dados em PostgreSQL, hospedada na AWS.
+### 🏗️ Engenharia de dados na prática
 
-Essa arquitetura possibilita dashboards escaláveis, relatórios automatizados e uma gestão mais centralizada dos dados de RH.
+Construí um **Data Warehouse de RH do zero**, integrando **[N] plataformas HRIS** via **Python** e **APIs REST** em uma camada centralizada em **PostgreSQL** hospedada na **AWS**, que hoje alimenta os dashboards de **Power BI** da empresa.
 
-### Áreas de interesse
+- 🔗 **[N] fontes de dados** unificadas em uma única fonte da verdade
+- ⏱️ **~[X] horas/mês** de relatórios manuais eliminadas
+- 📊 **[N] dashboards** atendendo **[N] stakeholders** em [áreas]
+- 🚀 Base escalável para People Analytics e modelos preditivos
 
-- People Analytics e Workforce Intelligence
-- Modelagem Preditiva e Machine Learning
-- Business Intelligence e Data Storytelling
-- Engenharia e Integração de Dados
-- Automação e Inteligência Artificial aplicada
-- Comportamento Humano e Neurociência
+### 📌 Projetos em destaque
 
-### Idiomas
+Veja a tabela de projetos na versão em inglês acima.
 
-- 🇧🇷 Português — Nativo
-- 🇬🇧 Inglês — Avançado
+### 🌍 Além dos dados
 
-### Além dos dados
+🇧🇷 Português (nativo) · 🇬🇧 Inglês (avançado)
 
-🎮 Nintendo | 🧘 Meditação | 🏹 Tiro com arco | 🛼 Patinação | ⚽ Esportes | 🌊 Kitesurf
+🎮 Nintendo · 🧘 Meditação · 🏹 Tiro com arco · 🛼 Patinação · ⚽ Esportes · 🌊 Kitesurf
 
 </details>
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fabicorallokuhlmann&style=flat-square&color=2F81F7" alt="Profile views" />
-</p>
 
 <p align="center">
   <i>Curiosity drives discovery. Data turns it into impact. ✨</i>
