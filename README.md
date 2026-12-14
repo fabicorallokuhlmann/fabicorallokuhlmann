@@ -18,7 +18,7 @@
 
 I turn complex data into insights that help organizations make better decisions. With a background in **Neuroscience** and hands-on experience in **People Analytics, Business Intelligence and Data Analytics**, I work where people, technology and business meet.
 
-I build end-to-end data solutions: integrating sources, modeling data, developing predictive models, automating processes and designing dashboards that turn information into action.
+I build end-to-end data solutions: integrating sources, modeling data, developing predictive models, automating processes and designing dashboards that turn information into action. I also apply **NLP** to the voice of employees, uncovering themes and sentiment in engagement surveys and exit interviews.
 
 > **Data is more than numbers.** It's an opportunity to understand people, uncover patterns and create meaningful impact.
 
@@ -28,7 +28,7 @@ I build end-to-end data solutions: integrating sources, modeling data, developin
 
 ### HR Data Warehouse | Architecture & Integration
 
-Built an **HR Data Warehouse from scratch**, integrating **[N] HRIS platforms** through **Python** and **REST APIs** into a centralized **PostgreSQL** layer hosted on **AWS**, which now feeds the company's **Power BI** dashboards.
+Built an **HR Data Warehouse from scratch**: integrated **[N] HRIS platforms** through **Python** and **REST APIs**, designed the data model and tables in a centralized **PostgreSQL** database (cloud-hosted on AWS), and connected it to the company's **Power BI** dashboards.
 
 ```mermaid
 graph LR
@@ -44,6 +44,7 @@ graph LR
 - 🔗 **[N] data sources** unified into a single source of truth
 - ⏱️ **~[X] hours/month** of manual reporting eliminated
 - 📊 **[N] dashboards** serving **[N] stakeholders** across [areas]
+- 🔒 **Privacy by design:** sensitive employee data handled under **LGPD** principles, with anonymization and role-based access control
 - 🚀 Scalable foundation for People Analytics and predictive models
 
 ---
@@ -56,6 +57,7 @@ graph LR
 | **[Project name 2](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result] | Python · Plotly |
 | **[Project name 3](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result] | SQL · Power BI |
 | **[Project name 4](https://github.com/fabicorallokuhlmann/REPO)** | [One-line description + result] | Python · APIs · gspread |
+| **[Employee Feedback NLP](https://github.com/fabicorallokuhlmann/REPO)** | [Topic and sentiment analysis of engagement survey and exit interview comments, e.g. "surfaced the top 5 drivers of attrition"] | Python · spaCy · NLTK |
 
 ---
 
@@ -80,7 +82,11 @@ graph LR
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+  <img src="https://img.shields.io/badge/statsmodels-4051B5?style=flat-square" alt="statsmodels" />
+  <img src="https://img.shields.io/badge/lifelines-2E7D32?style=flat-square" alt="lifelines" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
   <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
   <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" alt="NLTK" />
@@ -90,7 +96,8 @@ graph LR
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/psycopg2-336791?style=flat-square" alt="psycopg2" />
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" alt="REST APIs" />
   <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON" />
@@ -132,17 +139,18 @@ graph LR
 
 Transformo dados complexos em insights que ajudam organizações a tomar decisões melhores. Com formação em **Neurociência** e experiência prática em **People Analytics, Business Intelligence e Data Analytics**, atuo onde pessoas, tecnologia e negócios se encontram.
 
-Construo soluções de dados de ponta a ponta: integração de fontes, modelagem de dados, modelos preditivos, automação de processos e dashboards que transformam informação em ação.
+Construo soluções de dados de ponta a ponta: integração de fontes, modelagem de dados, modelos preditivos, automação de processos e dashboards que transformam informação em ação. Também aplico **NLP** à voz dos colaboradores, identificando temas e sentimentos em pesquisas de clima e entrevistas de desligamento.
 
 > **Dados são mais do que números.** São uma oportunidade de entender pessoas, revelar padrões e gerar impacto real.
 
 ### 🏗️ Engenharia de dados na prática
 
-Construí um **Data Warehouse de RH do zero**, integrando **[N] plataformas HRIS** via **Python** e **APIs REST** em uma camada centralizada em **PostgreSQL** hospedada na **AWS**, que hoje alimenta os dashboards de **Power BI** da empresa.
+Construí um **Data Warehouse de RH do zero**: integrei **[N] plataformas HRIS** via **Python** e **APIs REST**, modelei os dados e as tabelas em um banco **PostgreSQL** centralizado (hospedado na AWS) e o conectei aos dashboards de **Power BI** da empresa.
 
 - 🔗 **[N] fontes de dados** unificadas em uma única fonte da verdade
 - ⏱️ **~[X] horas/mês** de relatórios manuais eliminadas
 - 📊 **[N] dashboards** atendendo **[N] stakeholders** em [áreas]
+- 🔒 **Privacidade desde a concepção:** dados sensíveis de colaboradores tratados conforme a **LGPD**, com anonimização e controle de acesso por perfil
 - 🚀 Base escalável para People Analytics e modelos preditivos
 
 ### 📌 Projetos em destaque
